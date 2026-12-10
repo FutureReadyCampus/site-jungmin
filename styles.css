@@ -5,3 +5,6 @@
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 
 .teaching-areas{padding-top:55px;padding-bottom:20px}.teaching-areas h2{font-size:35px;margin-bottom:25px}.area-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.area-grid article{padding:21px;background:#f5eee0;border-top:2px solid var(--green)}.area-grid span{font-size:12px;font-weight:800;color:var(--green)}.area-grid h3{font-size:20px;margin:13px 0}.area-grid p{font-size:15px;color:var(--muted)}.experience-item .inline-link+.inline-link{margin-left:18px}@media(max-width:1000px){.area-grid{grid-template-columns:1fr 1fr}}@media(max-width:650px){.area-grid{grid-template-columns:1fr}.teaching-areas h2{font-size:29px}}
+
+.proof-head{justify-content:flex-start;gap:22px;padding:16px 0}.proof-head img{width:132px;height:136px;object-fit:contain;object-position:center bottom;border-radius:68px 68px 8px 8px;background:#e4e9dd}
+@media(max-width:650px){.proof-head{gap:15px;padding:14px 0}.proof-head img{width:104px;height:112px;border-radius:56px 56px 7px 7px}}
