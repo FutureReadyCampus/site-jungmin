@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jungmin.futurereadycampus.com/sitemap.xml
