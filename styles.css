@@ -8,53 +8,48 @@
   padding-top: 24px;
   padding-bottom: 10px;
 }
-.teaching-areas h2 {
+.teaching-areas > h2,
+.teaching-areas + .experience-list > h2:first-child {
   font-size: 26px;
-  margin-bottom: 10px;
+}
+.teaching-areas > h2 {
+  margin-bottom: 13px;
 }
 .area-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
   border-top: 2px solid var(--green);
   border-bottom: 1px solid var(--line);
-  background: #f5efe3;
+  background: var(--line);
 }
 .area-grid article {
-  padding: 10px 16px;
-}
-.area-grid article:nth-child(n+3) {
-  border-top: 1px solid var(--line);
+  padding: 13px 16px 14px;
+  background: #f5efe3;
 }
 .area-grid h3 {
-  margin-bottom: 2px;
+  margin-bottom: 5px;
   color: var(--green);
   font-size: 17px;
-  line-height: 1.4;
+  font-weight: 750;
+  line-height: 1.35;
+  letter-spacing: -.025em;
+  word-break: keep-all;
 }
 .area-grid p {
   color: var(--muted);
   font-size: 15px;
   line-height: 1.5;
   word-break: keep-all;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
 }
-.teaching-areas+.experience-list{padding-top:18px}
+.teaching-areas + .experience-list {
+  padding-top: 12px;
+}
 .experience-item .inline-link+.inline-link{margin-left:18px}
-@media (min-width: 651px) {
-  .area-grid article:nth-child(even) {
-    border-left: 1px solid var(--line);
-  }
-}
-@media (min-width: 901px) {
-  .teaching-areas {
-    display: grid;
-    grid-template-columns: 140px minmax(0, 1fr);
-    align-items: start;
-    column-gap: 20px;
-  }
-  .teaching-areas h2 {
-    margin-top: 8px;
-    margin-bottom: 0;
+@media (max-width: 1100px) {
+  .area-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 @media (max-width: 650px) {
@@ -62,10 +57,8 @@
     padding-top: 16px;
     padding-bottom: 6px;
   }
-  .teaching-areas + .experience-list {
-    padding-top: 12px;
-  }
-  .teaching-areas h2 {
+  .teaching-areas > h2,
+  .teaching-areas + .experience-list > h2:first-child {
     font-size: 23px;
   }
   .area-grid {
@@ -77,9 +70,6 @@
   .area-grid p {
     line-height: 1.45;
     word-break: normal;
-  }
-  .area-grid article + article {
-    border-top: 1px solid var(--line);
   }
 }
 
