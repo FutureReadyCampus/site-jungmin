@@ -4,18 +4,83 @@
 @media(max-width:650px){body{font-size:16px}.header-inner{padding:14px 20px;min-height:0}.brand{font-size:19px}.brand span{font-size:9px}.header-inner nav{order:3;width:100%;justify-content:space-between;gap:10px;font-size:13px}.header-email{order:2;width:auto;font-size:12px}.section{padding:46px 20px}.home-hero{padding-top:32px;padding-bottom:0;gap:28px}.home-copy h1{font-size:clamp(30px,7.6vw,40px);margin:19px 0}.lead{font-size:16px}.actions{margin-top:23px;gap:15px;flex-wrap:wrap}.button{padding:10px 16px}.hero-film video{aspect-ratio:4/5}.proof-section{--proof-gutter:20px}.proof-head{min-height:75px}.proof-head h2{font-size:28px}.proof-grid{grid-template-columns:1fr 1fr}.proof-card{padding:13px 10px;min-height:157px}.proof-card:nth-child(3){border-right:1px solid var(--line)}.proof-card:nth-child(even){border-right:0}.proof-card:nth-child(n+3){border-top:1px solid var(--line)}.proof-logo{height:60px}.proof-logo img{max-width:145px;max-height:44px}.proof-card strong{font-size:14px;min-height:40px}.proof-card small{font-size:12px}.home-next{grid-template-columns:1fr;gap:20px}.home-next h2{font-size:31px}.home-next a{grid-column:auto}.contact{display:block;padding:46px 20px}.contact h2{font-size:30px}.contact a{display:inline-block;font-size:18px;margin-top:24px}.footer{padding:23px 20px;display:block}.footer a{display:inline-block;margin-top:15px}.page-intro{padding-top:38px;padding-bottom:38px}.page-intro h1{font-size:39px}.page-intro p:last-child{font-size:16px}.experience-list>h2,.work-list>h2,.material-list>h2,.teaching-links>h2{font-size:29px}.experience-item{display:block;padding:25px 0}.org{margin-bottom:15px}.experience-item h3{font-size:21px}.profile-block{display:block}.profile-block dl{margin-top:25px}.work-grid,.material-grid{grid-template-columns:1fr}.material-grid article{grid-template-columns:120px 1fr;gap:15px;padding:14px}.pdf-preview{height:180px}.material-grid h3{font-size:19px}.teaching-links>div{display:block}.teaching-links a{display:block;margin-top:10px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 
-.teaching-areas{padding-top:24px;padding-bottom:10px}
-.teaching-areas h2{font-size:26px;margin-bottom:10px}
-.area-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 28px}
-.area-grid article{padding:8px 0;border-top:1px solid var(--line)}
-.area-grid h3{font-size:17px;margin-bottom:2px}
-.area-grid p{font-size:15px;line-height:1.45;color:var(--muted)}
+.teaching-areas {
+  padding-top: 24px;
+  padding-bottom: 10px;
+}
+.teaching-areas h2 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+.area-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 2px solid var(--green);
+  border-bottom: 1px solid var(--line);
+  background: #f5efe3;
+}
+.area-grid article {
+  padding: 10px 16px;
+}
+.area-grid article:nth-child(n+3) {
+  border-top: 1px solid var(--line);
+}
+.area-grid h3 {
+  margin-bottom: 2px;
+  color: var(--green);
+  font-size: 17px;
+  line-height: 1.4;
+}
+.area-grid p {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.5;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
 .teaching-areas+.experience-list{padding-top:18px}
 .experience-item .inline-link+.inline-link{margin-left:18px}
-@media(max-width:650px){
-  .teaching-areas{padding-top:20px;padding-bottom:6px}
-  .teaching-areas h2{font-size:23px}
-  .area-grid{grid-template-columns:1fr;gap:0}
+@media (min-width: 651px) {
+  .area-grid article:nth-child(even) {
+    border-left: 1px solid var(--line);
+  }
+}
+@media (min-width: 901px) {
+  .teaching-areas {
+    display: grid;
+    grid-template-columns: 140px minmax(0, 1fr);
+    align-items: start;
+    column-gap: 20px;
+  }
+  .teaching-areas h2 {
+    margin-top: 8px;
+    margin-bottom: 0;
+  }
+}
+@media (max-width: 650px) {
+  .teaching-areas {
+    padding-top: 16px;
+    padding-bottom: 6px;
+  }
+  .teaching-areas + .experience-list {
+    padding-top: 12px;
+  }
+  .teaching-areas h2 {
+    font-size: 23px;
+  }
+  .area-grid {
+    grid-template-columns: 1fr;
+  }
+  .area-grid article {
+    padding: 8px;
+  }
+  .area-grid p {
+    line-height: 1.45;
+    word-break: normal;
+  }
+  .area-grid article + article {
+    border-top: 1px solid var(--line);
+  }
 }
 
 .proof-head{justify-content:flex-start;gap:22px;padding:16px 0}.proof-head>img{width:132px;height:136px;object-fit:contain;object-position:center bottom;border-radius:68px 68px 8px 8px;background:#e4e9dd}
