@@ -97,6 +97,41 @@
   height: 64px;
   max-height: none;
 }
-.frc-org-brand strong {
-  font-size: 21px;
+/* FRC logo wordmark only. */
+@font-face {
+  font-family: Fraunces;
+  src: url('./assets/fonts/fraunces-600.woff2') format('woff2');
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Noto Sans CJK KR';
+  src: url('./assets/fonts/noto-cjk-kr-500.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+}
+.frc-brand-name > span {
+  display: block;
+}
+.frc-brand-name .frc-brand-en {
+  font: 600 clamp(12px, 1.15vw, 16px)/1.2 Fraunces, Georgia, serif;
+  letter-spacing: -.025em;
+  color: var(--ink);
+}
+.frc-brand-name .frc-brand-ko {
+  font: 500 12px/1.35 'Noto Sans CJK KR', SUIT, sans-serif;
+  margin-top: 3px;
+  letter-spacing: .025em;
+  color: var(--ink);
+}
+.frc-org-brand .frc-brand-en {
+  font-size: 18px;
+}
+.frc-org-brand .frc-brand-ko {
+  font-size: 14px;
+}
+@media (max-width: 1000px) {
+  .proof-card .frc-brand-en {
+    font-size: 14px;
+  }
 }
