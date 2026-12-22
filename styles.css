@@ -84,54 +84,13 @@
 .proof-qr{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;margin-left:auto;font-size:12px;font-weight:800;color:var(--green)}.proof-qr img{display:block;width:132px;height:132px;background:#fff;padding:5px;border:1px solid var(--line)}@media(max-width:650px){.proof-qr{font-size:10px;gap:2px}.proof-qr img{width:104px;height:104px;padding:3px}}
 
 /* Keep the proof marks on one optical scale despite different source aspect ratios. */
-.proof-logo{height:64px}.proof-logo img{display:block;width:auto;height:auto;max-width:100%;max-height:none;object-fit:contain}.proof-logo.logo-frc img{width:auto;height:64px}.proof-logo.logo-upstage img{width:168px}.proof-logo.logo-skt img{width:145px}.proof-logo.logo-eduwill img{width:117px}.proof-logo.logo-samsung-cnt img{width:175px}.proof-logo.text-mark{font-size:31px;font-weight:850}
-@media(max-width:650px){.proof-logo{height:57px}.proof-logo.logo-frc img{height:57px}.proof-logo.logo-upstage img{width:136px}.proof-logo.logo-skt img{width:125px}.proof-logo.logo-eduwill img{width:101px}.proof-logo.logo-samsung-cnt img{width:136px}.proof-logo.text-mark{font-size:26px}}
+.proof-logo{height:64px}.proof-logo img{display:block;width:auto;height:auto;max-width:100%;max-height:none;object-fit:contain}.proof-logo.logo-frc{height:107px}.proof-logo.logo-frc img{width:100%;height:auto;max-width:168px}.proof-logo.logo-upstage img{width:168px}.proof-logo.logo-skt img{width:145px}.proof-logo.logo-eduwill img{width:117px}.proof-logo.logo-samsung-cnt img{width:175px}.proof-logo.text-mark{font-size:31px;font-weight:850}
+@media(max-width:650px){.proof-logo{height:57px}.proof-logo.logo-frc{height:97px}.proof-logo.logo-frc img{max-width:145px}.proof-logo.logo-upstage img{width:136px}.proof-logo.logo-skt img{width:125px}.proof-logo.logo-eduwill img{width:101px}.proof-logo.logo-samsung-cnt img{width:136px}.proof-logo.text-mark{font-size:26px}}
 
-.frc-org-brand {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
 .frc-org-brand img {
-  width: auto;
-  height: 64px;
-  max-height: none;
-}
-/* FRC logo wordmark only. */
-@font-face {
-  font-family: Fraunces;
-  src: url('./assets/fonts/fraunces-600.woff2') format('woff2');
-  font-weight: 600;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Gowun Dodum';
-  src: url('./assets/fonts/gowun-dodum-400.woff2') format('woff2');
-  font-weight: 400;
-  font-display: swap;
-}
-.frc-brand-name > span {
   display: block;
-}
-.frc-brand-name .frc-brand-en {
-  font: 600 clamp(12px, 1.15vw, 16px)/1.2 Fraunces, Georgia, serif;
-  letter-spacing: -.025em;
-  color: var(--ink);
-}
-.frc-brand-name .frc-brand-ko {
-  font: 400 12px/1.35 'Gowun Dodum', SUIT, sans-serif;
-  margin-top: 3px;
-  letter-spacing: .025em;
-  color: var(--ink);
-}
-.frc-org-brand .frc-brand-en {
-  font-size: 18px;
-}
-.frc-org-brand .frc-brand-ko {
-  font-size: 14px;
-}
-@media (max-width: 1000px) {
-  .proof-card .frc-brand-en {
-    font-size: 14px;
-  }
+  width: 185px;
+  max-width: 100%;
+  height: auto;
+  max-height: none;
 }
